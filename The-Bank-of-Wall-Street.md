@@ -6,7 +6,7 @@
 
 ![Screenshot (730)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/7a7367e6-efd3-4b1f-9583-89ecbaa38ea6)
 
-![Screenshot (731)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/f6f364eb-0084-4173-ba7e-84a11db85168)
+![Screenshot (752)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/8e5b5513-877f-430b-8749-3fabaf500a6a)
 
 ![Screenshot (733)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/74396dbd-a316-4bf9-95cb-686c84616045)
 
