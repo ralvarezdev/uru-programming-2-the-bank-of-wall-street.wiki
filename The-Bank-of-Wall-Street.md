@@ -1,37 +1,49 @@
-![Screenshot (727)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/6a44aad4-9149-4881-9016-570e49653183)
+![Screenshot (843)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/93268cdb-84ed-42c2-8bf3-55ffa3efc55d)
 
-![Screenshot (728)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/c9f3101e-747a-41aa-af3c-c9d037ac5faa)
+![Screenshot (844)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/c61117d1-dab3-4993-a500-d2f856032ae5)
 
-![Screenshot (729)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/ca43d2d7-07cf-4fc4-b870-75f0a6f0c81a)
+![Screenshot (863)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/386aec69-a9c0-49e1-ad53-1611f3423e8d)
 
 ![Screenshot (730)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/7a7367e6-efd3-4b1f-9583-89ecbaa38ea6)
 
 ![Screenshot (752)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/8e5b5513-877f-430b-8749-3fabaf500a6a)
 
-![Screenshot (733)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/74396dbd-a316-4bf9-95cb-686c84616045)
+![Screenshot (849)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/19bc8281-27b0-4a12-980d-38bdb017f6b7)
+
+![Screenshot (850)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/7461549d-0115-4c24-a459-20b6d2b36989)
+
+![Screenshot (851)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/37e9d8a9-3c1d-446c-83da-566711aa9c6e)
 
 ![Screenshot (734)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/86935aca-9a0a-4a70-bb91-f68d4fc164ed)
 
-![Screenshot (736)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/8576273a-c524-4ce1-8d67-520a731eb803)
+![Screenshot (857)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/575981a1-add3-48cf-99d7-ea238ed231b3)
 
-![Screenshot (737)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/9ea3a3f7-30b5-4c75-96dd-33a546c6490f)
+![Screenshot (858)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/88fcfb0b-f437-4611-89d2-23720078dbdf)
 
-![Screenshot (738)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/b66d0d1f-0e02-4cf4-a62f-b49897c4b7f1)
+![Screenshot (859)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/a03663e4-ab43-407b-ab34-0d3aa8c7350a)
 
-![Screenshot (739)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/e03b7c93-d6d7-4b8b-8268-d07d6103317b)
+![Screenshot (860)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/d196f097-4c09-461a-92d6-0689a5d42b85)
 
-![Screenshot (740)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/f6af85e0-1d5c-4930-a996-72bc89e638ce)
+![Screenshot (861)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/4d2b8c94-f6c1-481b-a4fc-6ed5b6c42695)
 
-![Screenshot (741)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/8ce852b1-6945-450c-90f6-2c7df02ebc2f)
+![Screenshot (862)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/cf1dc76e-1ee2-4a1b-940a-95683e712fdb)
 
-![Screenshot (742)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/fa174dfa-70b6-4424-a8aa-fdc763ba3f33)
+![Screenshot (864)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/cf395916-ff54-4800-b434-f5950fe4f860)
 
-![Screenshot (743)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/f44cf37a-fe41-4435-a4e6-648352ef0deb)
+![Screenshot (865)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/fbe72929-427a-4326-90a5-833fb5628863)
 
-![Screenshot (744)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/e2ceb63d-802a-4479-b8e2-55fe1a12d403)
+![Screenshot (866)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/615ac514-88ba-4c0f-a84a-837e67f7254a)
 
-![Screenshot 2023-11-15 145420](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/ddfa937f-3501-466e-9ea0-66b9e8835fe3)
+![Screenshot (867)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/b8457b59-1829-4d6b-8700-40c4dce95b7e)
 
-![Screenshot 2023-11-15 145431](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/f4f298ad-0da0-4d63-bafe-07d5da196681)
+![Screenshot (868)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/ccbac7f4-cc9b-4f53-8f1d-9aa499218dcd)
 
-![Screenshot 2023-11-15 145448](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/022c1d6a-6cb2-4e7e-bcfd-ff12489e4ade)
+![Screenshot (869)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/17e1e2e1-c3d8-4190-96da-65fa41de438e)
+
+![Screenshot (870)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/6118ceef-8559-4485-b830-a94010ee328a)
+
+![Screenshot (871)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/8380b9d8-695f-4073-a196-b5c9045d6d1a)
+
+![Screenshot (872)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/27990676-5fe2-4c09-9e50-572b0a3722e9)
+
+![Screenshot (873)](https://github.com/ralvarezdev/ProyectoLaboratorio_RR/assets/86166683/ded59c66-c58f-47e8-be40-ffbb318ee4c9)
